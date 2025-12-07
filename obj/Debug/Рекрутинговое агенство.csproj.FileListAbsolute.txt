@@ -1,0 +1,136 @@
+D:\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe.config
+D:\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe
+D:\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.pdb
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Properties.Resources.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.GenerateResource.cache
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.CoreCompileInputs.cache
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.exe
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.pdb
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Form6.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe.config
+C:\Users\1\Desktop\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe
+C:\Users\1\Desktop\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.pdb
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.SuggestedBindingRedirects.cache
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorAdmin.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Menu.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Properties.Resources.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.GenerateResource.cache
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.exe
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.pdb
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorDispet.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuAdmin.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuDispet.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn1.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn2.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn3.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn4.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn5.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn6.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn7.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn8.resources
+E:\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe.config
+E:\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe
+E:\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.pdb
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.AssemblyReference.cache
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorAdmin.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorDispet.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Form6.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn1.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn2.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn3.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn4.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn5.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn6.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn7.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn8.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Menu.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuAdmin.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuDispet.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Properties.Resources.resources
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.GenerateResource.cache
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.CoreCompileInputs.cache
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.exe
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.pdb
+E:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Thelephon.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csprojAssemblyReference.cache
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorAdmin.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorDispet.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn1.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn2.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn3.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn4.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn5.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn6.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn7.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn8.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Menu.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuAdmin.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuDispet.resources
+D:\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Thelephon.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Thelephon.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn1_Dispether.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn1_Cars.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn3_Smena.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn5_Vznos.resources
+C:\Users\1\Desktop\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn5_Skidka.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe.config
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.pdb
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.SuggestedBindingRedirects.cache
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn1_Cars.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn1_Dispether.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn3_Smena.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn5_Skidka.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn5_Vznos.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorAdmin.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorDispet.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn1.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn2.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn3.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn4.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn5.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn6.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn7.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn8.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Menu.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuAdmin.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuDispet.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Properties.Resources.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Thelephon.resources
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.GenerateResource.cache
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.exe
+C:\Users\1\Desktop\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.pdb
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe.config
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.exe
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\bin\Debug\Рекрутинговое агенство.pdb
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn1_Cars.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn1_Dispether.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn3_Smena.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn5_Skidka.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Add_btn5_Vznos.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorAdmin.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.AutorDispet.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn1.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn2.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn3.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn4.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenAdmin.btn5.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn6.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn7.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenDispet.btn8.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Menu.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuAdmin.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.MenuDispet.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Properties.Resources.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое_агенство.Thelephon.resources
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.GenerateResource.cache
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.exe
+C:\Users\1\Desktop\Документы\Приложение  Интернет Магазин IKEA\Рекрутинговое агенство\obj\Debug\Рекрутинговое агенство.pdb

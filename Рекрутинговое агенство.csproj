@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A4CD048E-BD0D-4B09-86D8-9B5EB62B45EB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Рекрутинговое_агенство</RootNamespace>
+    <AssemblyName>Рекрутинговое агенство</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Add_btn1_Cars.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Add_btn1_Cars.Designer.cs">
+      <DependentUpon>Add_btn1_Cars.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Add_btn1_Dispether.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Add_btn1_Dispether.Designer.cs">
+      <DependentUpon>Add_btn1_Dispether.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Add_btn3_Smena.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Add_btn3_Smena.Designer.cs">
+      <DependentUpon>Add_btn3_Smena.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Add_btn5_Skidka.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Add_btn5_Skidka.Designer.cs">
+      <DependentUpon>Add_btn5_Skidka.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Add_btn5_Vznos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Add_btn5_Vznos.Designer.cs">
+      <DependentUpon>Add_btn5_Vznos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class1.cs" />
+    <Compile Include="AutorAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutorAdmin.Designer.cs">
+      <DependentUpon>AutorAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AutorDispet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutorDispet.Designer.cs">
+      <DependentUpon>AutorDispet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenAdmin\btn1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenAdmin\btn1.Designer.cs">
+      <DependentUpon>btn1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenAdmin\btn2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenAdmin\btn2.Designer.cs">
+      <DependentUpon>btn2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenAdmin\btn3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenAdmin\btn3.Designer.cs">
+      <DependentUpon>btn3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenAdmin\btn4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenAdmin\btn4.Designer.cs">
+      <DependentUpon>btn4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenAdmin\btn5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenAdmin\btn5.Designer.cs">
+      <DependentUpon>btn5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenDispet\btn6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenDispet\btn6.Designer.cs">
+      <DependentUpon>btn6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenDispet\btn7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenDispet\btn7.Designer.cs">
+      <DependentUpon>btn7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenDispet\btn8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenDispet\btn8.Designer.cs">
+      <DependentUpon>btn8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenuAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenuAdmin.Designer.cs">
+      <DependentUpon>MenuAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenuDispet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenuDispet.Designer.cs">
+      <DependentUpon>MenuDispet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Thelephon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thelephon.Designer.cs">
+      <DependentUpon>Thelephon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThemeColor.cs" />
+    <EmbeddedResource Include="Add_btn1_Cars.resx">
+      <DependentUpon>Add_btn1_Cars.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Add_btn1_Dispether.resx">
+      <DependentUpon>Add_btn1_Dispether.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Add_btn3_Smena.resx">
+      <DependentUpon>Add_btn3_Smena.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Add_btn5_Skidka.resx">
+      <DependentUpon>Add_btn5_Skidka.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Add_btn5_Vznos.resx">
+      <DependentUpon>Add_btn5_Vznos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AutorAdmin.resx">
+      <DependentUpon>AutorAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AutorDispet.resx">
+      <DependentUpon>AutorDispet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenAdmin\btn1.resx">
+      <DependentUpon>btn1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenAdmin\btn2.resx">
+      <DependentUpon>btn2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenAdmin\btn3.resx">
+      <DependentUpon>btn3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenAdmin\btn4.resx">
+      <DependentUpon>btn4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenAdmin\btn5.resx">
+      <DependentUpon>btn5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenDispet\btn6.resx">
+      <DependentUpon>btn6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenDispet\btn7.resx">
+      <DependentUpon>btn7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenDispet\btn8.resx">
+      <DependentUpon>btn8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menu.resx">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuAdmin.resx">
+      <DependentUpon>MenuAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuDispet.resx">
+      <DependentUpon>MenuDispet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Thelephon.resx">
+      <DependentUpon>Thelephon.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
